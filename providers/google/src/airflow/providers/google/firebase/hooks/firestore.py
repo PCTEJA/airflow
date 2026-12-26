@@ -47,8 +47,6 @@ def _normalize_utc(dt: datetime) -> datetime:
 
 
 def _is_matching_snapshot_time(requested: Any, existing: Any) -> bool:
-    if requested is None:
-        return True
     if not isinstance(requested, str) or not isinstance(existing, str):
         return requested == existing
     try:
